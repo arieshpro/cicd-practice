@@ -10,5 +10,14 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
       - name: Say hello
         run: echo "Hello from GitHub Actions"
+
+      - name: List project files
+        run: ls -la
+
+      - name: Read application file
+        run: cat app.txt
