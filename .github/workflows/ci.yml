@@ -21,3 +21,6 @@ jobs:
 
       - name: Read application file
         run: cat app.txt
+	
+      - name: Run Python tests
+        run: python -m unittest -v
